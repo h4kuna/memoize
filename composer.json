@@ -40,6 +40,7 @@
     "coverage": "XDEBUG_MODE=coverage vendor/bin/phpunit tests/src --coverage-filter src --coverage-html coverage.html",
     "cs": "vendor/bin/phpcs",
     "qa": [
+      "@composer audit",
       "@tests",
       "@cs",
       "@stan"
